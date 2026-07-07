@@ -53,18 +53,20 @@ do
     echo "3) Read MP3 Metadata"
     echo "4) Rename Files"
     echo "5) Search Library"
-    echo "6) Exit"
-    echo
+    echo "6) create report"
+    echo "7) exit"
     read -p "Choose an option: " choice
 
     case $choice in
-        1) ./modules/scan.sh; read -p "Press Enter to continue..." ;;
-        2) echo "Duplicate finder coming soon..."; read -p "Press Enter..." ;;
-        3) echo "Metadata reader coming soon..."; read -p "Press Enter..." ;;
-        4) echo "Rename tool coming soon..."; read -p "Press Enter..." ;;
-        5) echo "Search tool coming soon..."; read -p "Press Enter..." ;;
-        6) exit ;;
-        *) echo "Invalid choice."; sleep 2 ;;
-    esac
+    1) ./modules/scan.sh; read -p "Press Enter to continue..." ;;
+    2) ./modules/duplicates.sh; read -p "Press Enter to continue..." ;;
+    3) echo "Metadata reader coming soon..."; read -p "Press Enter..." ;;
+    4) echo "Rename tool coming soon..."; read -p "Press Enter..." ;;
+    5) echo "Search tool coming soon..."; read -p "Press Enter..." ;;
+    6) ./modules/report.sh; read -p "Press Enter to continue..." ;;
+    7) exit ;;
+    *) echo "Invalid choice."; sleep 2 ;;
+esac 
+    
 done
 
