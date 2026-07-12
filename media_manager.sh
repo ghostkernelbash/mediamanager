@@ -1,3 +1,4 @@
+
 #!/bin/bash
 
 MUSIC_FOLDER="$HOME/Music"
