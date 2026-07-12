@@ -1,0 +1,16 @@
+# Log files
+logs/
+
+# Backups
+backups/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Vim swap files
+*.swp
+
+# Nano backups
+*.save
